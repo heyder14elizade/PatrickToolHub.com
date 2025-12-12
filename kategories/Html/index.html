@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AI Tools Landing</title>
+  <style>
+    :root{
+      --bg:#5b2bd6;
+      --accent:#ffd400;
+      --card:#ffd84d;
+      --muted: rgba(0,0,0,0.25);
+      --glass: rgba(255,255,255,0.06);
+      --radius: 40px;
+      --max-w:1000px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      min-height:100vh;
+      background: linear-gradient(135deg,#6a33d9 0%, #4b1db0 100%);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:40px 20px;
+      color:#111;
+    }
+    .wrap{
+      width:100%;
+      max-width:var(--max-w);
+      background: repeating-linear-gradient(45deg, rgba(0,0,0,0.02) 0 40px, transparent 40px 80px);
+      border-radius:18px;
+      padding:32px;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.35);
+      position:relative;
+    }
+    header{
+      display:flex;
+      gap:16px;
+      align-items:center;
+      margin-bottom:22px;
+    }
+    .brand{
+      display:flex;align-items:center;gap:12px;
+    }
+    .yt-btn{
+      display:inline-flex;align-items:center;gap:10px;padding:10px 14px;border-radius:999px;background:var(--card);box-shadow: 0 8px 0 var(--muted);
+      text-decoration:none;color:#111;font-weight:700;transition:transform .18s ease;white-space:nowrap;
+    }
+    .yt-btn:hover{transform:translateY(-4px)}
+    .yt-icon{width:22px;height:22px;display:inline-block}
+
+    main{
+      display:flex;flex-direction:column;gap:18px;padding:8px 2px 20px;
+    }
+    .link-card{
+      background: linear-gradient(180deg, var(--card), #ffd25a);
+      padding:18px 20px;border-radius:30px;display:flex;align-items:center;justify-content:space-between;
+      box-shadow: 0 12px 0 rgba(0,0,0,0.18);text-decoration:none;color:#111;font-weight:700;transition:transform .18s, box-shadow .18s;
+    }
+    .link-card:hover{transform:translateY(-6px);box-shadow:0 20px 30px rgba(0,0,0,0.25)}
+    .link-left{display:flex;align-items:center;gap:14px}
+    .logo-circle{width:48px;height:48px;border-radius:999px;background:var(--bg);display:flex;align-items:center;justify-content:center;color:white;font-weight:800;box-shadow: inset 0 -6px rgba(0,0,0,0.15)}
+    .title{font-size:16px}
+    .sub{font-size:13px;color:rgba(0,0,0,0.6);font-weight:600}
+
+    footer{
+      margin-top:22px;padding:20px;border-radius:14px;background:linear-gradient(180deg, rgba(0,0,0,0.06), rgba(255,255,255,0.02));text-align:center;color:#fff;
+    }
+    .footer-note{font-weight:700}
+
+   
+    @media (max-width:640px){
+      .link-card{padding:14px}
+      .logo-circle{width:44px;height:44px}
+      .yt-btn{padding:8px 12px}
+    }
+
+    /* small animation accent */
+    .float-badge{position:absolute;right:28px;top:18px;background:rgba(255,255,255,0.06);border-radius:999px;padding:8px 12px;color:#fff;font-weight:700;backdrop-filter: blur(6px)}
+  </style>
+</head>
+<body>
+  <div class="wrap" role="main">
+    <div class="float-badge">AI Links</div>
+    <header>
+      <div class="brand">
+        <img src="../img/Paulin əsəri_ Grafik və Portret.png" alt="profile" style="width:90px;height:90px;border-radius:50%;object-fit:cover;border:4px solid var(--accent);box-shadow:0 6px 20px rgba(0,0,0,0.4);" />
+        <a class="yt-btn" href="https://www.youtube.com/channel/UCo159VLoUAyKSXqUoh0bFyg" target="_blank" rel="noopener noreferrer" style="display:flex;align-items:center;gap:10px;">
+          <img src="../img/download-removebg-preview (6).png" alt="YouTube Logo" style="width:28px;height:28px;object-fit:contain;" />
+          My YouTube Channel
+        </a>
+      </div>
+    </header>
+
+    <main>
+      <a class="link-card" href="https://www.mindvideo.ai/" target="_blank" rel="noopener noreferrer">
+        <div class="link-left">
+          <div class="logo-circle">AI</div>
+          <div>
+            <div class="title">Base AI Generator (Free)</div>
+            <div class="sub">MindVideo - fast video generation</div>
+          </div>
+        </div>
+        <div class="chev">→</div>
+      </a>
+
+      <a class="link-card" href="https://chatgpt.com/g/g-68563f990588819199b5a1137ac681ec-make-asmr-images-and-prompts" target="_blank" rel="noopener noreferrer">
+        <div class="link-left">
+          <div class="logo-circle">IMG</div>
+          <div>
+            <div class="title">Free Image Generator</div>
+            <div class="sub">Create AI images + prompts</div>
+          </div>
+        </div>
+        <div class="chev">→</div>
+      </a>
+
+      <a class="link-card" href="https://www.decohere.ai/realtime" target="_blank" rel="noopener noreferrer">
+        <div class="link-left">
+          <div class="logo-circle">RT</div>
+          <div>
+            <div class="title">Realtime AI</div>
+            <div class="sub">Low-latency realtime models</div>
+          </div>
+        </div>
+        <div class="chev">→</div>
+      </a>
+
+      <a class="link-card" href="https://app.vidiq.com/" target="_blank" rel="noopener noreferrer">
+        <div class="link-left">
+          <div class="logo-circle">YT</div>
+          <div>
+            <div class="title">YouTube Recommendations</div>
+            <div class="sub">VidIQ - growth & optimization</div>
+          </div>
+        </div>
+        <div class="chev">→</div>
+      </a>
+
+    </main>
+
+    <footer>
+      <div class="footer-note">All services are free</div>
+      <div style="margin-top:8px;font-size:13px;opacity:0.9;color:#fff;">Links open in a new tab. Feel free to customize visuals, colors, and text.</div>
+    </footer>
+  </div>
+</body>
+</html>
